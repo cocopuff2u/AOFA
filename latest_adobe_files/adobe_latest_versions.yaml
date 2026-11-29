@@ -1,4 +1,4 @@
-last_updated: November 29, 2026 03:37 AM EST
+last_updated: November 29, 2026 12:40 PM EST
 products:
 - display_name: Acrobat
   sap_code: APRO
@@ -610,7 +610,7 @@ products:
 - display_name: Premiere (Beta)
   sap_code: PPROBETA
   version: '27.1'
-  full_version: 27.1.0.60
+  full_version: 27.1.0.62
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
