@@ -1,5 +1,11 @@
-last_updated: "November 30, 2026 04:13 PM EST"
+last_updated: "December 01, 2026 05:41 AM EST"
 versions:
+  - display_name: "Media Encoder (Beta)"
+    sap_code: "AMEBETA"
+    version: "27.1"
+    full_version: "27.1.0.64"
+    release_date: "2026-12-01"
+    date_source: "first_seen"
   - display_name: "Premiere (Beta)"
     sap_code: "PPROBETA"
     version: "27.1"
