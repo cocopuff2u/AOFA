@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 01, 2026 05:41 AM EST",
+  "last_updated": "December 02, 2026 03:47 AM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -11,7 +11,7 @@
     },
     "AEFTBETA": {
       "display_name": "After Effects (Beta)",
-      "version": "27.1.0.62"
+      "version": "27.1.0.63"
     },
     "AICY": {
       "display_name": "InCopy",
@@ -31,7 +31,7 @@
     },
     "ARDR": {
       "display_name": "Acrobat Reader",
-      "version": "26.003.22110"
+      "version": "26.003.22182"
     },
     "ASCT": {
       "display_name": "Scout CC",
