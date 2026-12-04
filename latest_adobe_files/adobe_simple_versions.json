@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 04, 2026 11:52 AM EST",
+  "last_updated": "December 04, 2026 06:48 PM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -11,7 +11,7 @@
     },
     "AEFTBETA": {
       "display_name": "After Effects (Beta)",
-      "version": "27.1.0.65"
+      "version": "27.1.0.66"
     },
     "AICY": {
       "display_name": "InCopy",
@@ -139,7 +139,7 @@
     },
     "PPROBETA": {
       "display_name": "Premiere (Beta)",
-      "version": "27.1.0.67"
+      "version": "27.1.0.68"
     },
     "SBSTA": {
       "display_name": "Substance 3D Sampler",
