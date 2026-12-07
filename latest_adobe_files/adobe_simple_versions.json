@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 07, 2026 02:49 AM EST",
+  "last_updated": "December 07, 2026 04:43 PM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -7,11 +7,11 @@
     },
     "AEFT": {
       "display_name": "After Effects",
-      "version": "27.0.0.78"
+      "version": "27.0.1.10"
     },
     "AEFTBETA": {
       "display_name": "After Effects (Beta)",
-      "version": "27.1.0.66"
+      "version": "27.1.0.69"
     },
     "AICY": {
       "display_name": "InCopy",
@@ -19,11 +19,11 @@
     },
     "AME": {
       "display_name": "Media Encoder",
-      "version": "27.0.0.72"
+      "version": "27.0.1.6"
     },
     "AMEBETA": {
       "display_name": "Media Encoder (Beta)",
-      "version": "27.1.0.69"
+      "version": "27.1.0.70"
     },
     "APRO": {
       "display_name": "Acrobat",
@@ -39,11 +39,11 @@
     },
     "AUDT": {
       "display_name": "Audition",
-      "version": "27.0.0.67"
+      "version": "27.0.1.2"
     },
     "AUDTBETA": {
       "display_name": "Audition (Beta)",
-      "version": "27.1.0.70"
+      "version": "27.1.0.71"
     },
     "CHAR": {
       "display_name": "Character Animator",
@@ -95,7 +95,7 @@
     },
     "KBRG": {
       "display_name": "Bridge",
-      "version": "17.0.0.92"
+      "version": "17.0.1.34"
     },
     "KBRGBETA": {
       "display_name": "Bridge (Beta)",
@@ -135,11 +135,11 @@
     },
     "PPRO": {
       "display_name": "Premiere",
-      "version": "27.0.0.88"
+      "version": "27.0.1.7"
     },
     "PPROBETA": {
       "display_name": "Premiere (Beta)",
-      "version": "27.1.0.70"
+      "version": "27.1.0.71"
     },
     "SBSTA": {
       "display_name": "Substance 3D Sampler",
