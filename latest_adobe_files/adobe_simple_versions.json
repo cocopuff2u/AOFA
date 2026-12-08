@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 07, 2026 04:43 PM EST",
+  "last_updated": "December 08, 2026 02:33 AM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -127,7 +127,7 @@
     },
     "PHSP": {
       "display_name": "Photoshop",
-      "version": "28.0.0.20"
+      "version": "28.0.1.8"
     },
     "PHSPBETA": {
       "display_name": "Photoshop (Beta)",

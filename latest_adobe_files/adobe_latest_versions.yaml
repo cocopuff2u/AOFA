@@ -1,4 +1,4 @@
-last_updated: December 07, 2026 04:43 PM EST
+last_updated: December 08, 2026 02:33 AM EST
 products:
 - display_name: Acrobat
   sap_code: APRO
@@ -190,7 +190,7 @@ products:
   release_date: N/A
   license_mode: FREEMIUM
   min_macos_version: 14.0.0
-  download_size: 1.65 GB
+  download_size: 1.52 GB
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
@@ -548,17 +548,17 @@ products:
   categories: []
 - display_name: Photoshop
   sap_code: PHSP
-  version: '28.0'
-  full_version: 28.0.0.20
+  version: 28.0.1
+  full_version: 28.0.1.8
   release_date: N/A
   license_mode: PAID
   min_macos_version: 14.0.0
-  download_size: 7.05 GB
+  download_size: N/A
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/PHSP/28.0/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/PHSP/28.0.1/96x96.png
   product_page: https://www.adobe.com/products/photoshop
   whats_new_url: https://helpx.adobe.com/photoshop/using/whats-new.html
   system_requirements_url: https://helpx.adobe.com/photoshop/system-requirements.html
