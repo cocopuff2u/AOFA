@@ -1,4 +1,4 @@
-last_updated: December 08, 2026 02:33 AM EST
+last_updated: December 08, 2026 03:15 PM EST
 products:
 - display_name: Acrobat
   sap_code: APRO
@@ -22,15 +22,15 @@ products:
 - display_name: Acrobat Reader
   sap_code: ARDR
   version: '26.003'
-  full_version: 26.003.22182
-  release_date: '2026-12-01'
+  full_version: 26.003.22210
+  release_date: '2026-12-08'
   license_mode: FREE
   min_macos_version: N/A
   download_size: 712.4 MB
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
-  download_url_universal: https://ardownload2.adobe.com/pub/adobe/reader/mac/AcrobatDC/2600322182/AcroRdrDC_2600322182_MUI.dmg
+  download_url_universal: https://ardownload2.adobe.com/pub/adobe/reader/mac/AcrobatDC/2600322210/AcroRdrDC_2600322210_MUI.dmg
   icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/APRO/26.1/96x96.png
   product_page: https://www.adobe.com/acrobat/pdf-reader.html
   whats_new_url: https://helpx.adobe.com/acrobat/release-note/release-notes-acrobat-reader.html
@@ -75,7 +75,7 @@ products:
 - display_name: After Effects (Beta)
   sap_code: AEFTBETA
   version: '27.1'
-  full_version: 27.1.0.69
+  full_version: 27.1.0.70
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
@@ -264,8 +264,8 @@ products:
   - ar
 - display_name: Dreamweaver
   sap_code: DRWV
-  version: 21.8.2
-  full_version: 21.8.2.15995
+  version: 21.8.3
+  full_version: 21.8.3.16011
   release_date: N/A
   license_mode: PAID
   min_macos_version: '10.14'
@@ -274,7 +274,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/DRWV/21.8.2/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/DRWV/21.8.3/96x96.png
   product_page: https://www.adobe.com/go/dreamweaver
   whats_new_url: https://www.adobe.com/go/dw_whatsnew
   system_requirements_url: https://www.adobe.com/go/system_req_page_dreamweaver_prod
@@ -367,17 +367,17 @@ products:
   categories: []
 - display_name: Illustrator
   sap_code: ILST
-  version: '31.0'
-  full_version: 31.0.0.84
+  version: 31.0.1
+  full_version: 31.0.1.8
   release_date: N/A
   license_mode: PAID
   min_macos_version: 14.0.0
-  download_size: 5.13 GB
+  download_size: N/A
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/ILST/31.0/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/ILST/31.0.1/96x96.png
   product_page: https://creative.adobe.com/products/illustrator
   whats_new_url: https://helpx.adobe.com/illustrator/using/whats-new.html
   system_requirements_url: https://helpx.adobe.com/illustrator/system-requirements.html
@@ -405,8 +405,8 @@ products:
   - prerelease
 - display_name: InCopy
   sap_code: AICY
-  version: '22.0'
-  full_version: 22.0.0.104
+  version: 22.0.1
+  full_version: 22.0.1.010
   release_date: N/A
   license_mode: PAID
   min_macos_version: 14.0.0
@@ -415,7 +415,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/AICY/22.0/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/AICY/22.0.1/96x96.png
   product_page: https://www.adobe.com/products/incopy.html
   whats_new_url: https://helpx.adobe.com/incopy/using/whats-new.html
   system_requirements_url: https://helpx.adobe.com/incopy/system-requirements.html
@@ -423,8 +423,8 @@ products:
   - design
 - display_name: InDesign
   sap_code: IDSN
-  version: '22.0'
-  full_version: 22.0.0.104
+  version: 22.0.1
+  full_version: 22.0.1.010
   release_date: N/A
   license_mode: PAID
   min_macos_version: 14.0.0
@@ -433,7 +433,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/IDSN/22.0/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/IDSN/22.0.1/96x96.png
   product_page: https://www.adobe.com/products/indesign.html
   whats_new_url: https://helpx.adobe.com/indesign/using/whats-new.html
   system_requirements_url: https://helpx.adobe.com/indesign/system-requirements.html
@@ -514,7 +514,7 @@ products:
 - display_name: Media Encoder (Beta)
   sap_code: AMEBETA
   version: '27.1'
-  full_version: 27.1.0.70
+  full_version: 27.1.0.71
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
@@ -644,8 +644,8 @@ products:
   categories: []
 - display_name: Substance 3D Designer
   sap_code: SBSTD
-  version: 16.0.7
-  full_version: 16.0.7.11787
+  version: 16.1.0
+  full_version: 16.1.0.12119
   release_date: N/A
   license_mode: PAID
   min_macos_version: 14.0.0
@@ -654,7 +654,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/SBSTD/16.0.7/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/SBSTD/16.1.0/96x96.png
   product_page: https://www.adobe.com/go/designer-more-info
   whats_new_url: https://www.adobe.com/go/Substance-3D-release-notes-Designer
   system_requirements_url: https://www.adobe.com/go/Substance-3D-system-requirements-Designer
@@ -662,8 +662,8 @@ products:
   - ar
 - display_name: Substance 3D Painter
   sap_code: SBSTP
-  version: 12.2.0
-  full_version: 12.2.0.5909
+  version: 12.2.1
+  full_version: 12.2.1.6151
   release_date: N/A
   license_mode: PAID
   min_macos_version: 12.0.0
@@ -672,7 +672,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/SBSTP/12.2.0/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/SBSTP/12.2.1/96x96.png
   product_page: https://www.adobe.com/go/painter-more-info
   whats_new_url: https://www.adobe.com/go/painter-release-notes
   system_requirements_url: https://www.adobe.com/go/Substance-3D-system-requirements-Painter
@@ -680,17 +680,17 @@ products:
   - ar
 - display_name: Substance 3D Sampler
   sap_code: SBSTA
-  version: 6.0.4
-  full_version: 6.0.4.10899
+  version: 6.1.0
+  full_version: 6.1.0.11478
   release_date: N/A
   license_mode: PAID
-  min_macos_version: 12.0.0
+  min_macos_version: 14.0.0
   download_size: N/A
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/SBSTA/6.0.4/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/SBSTA/6.1.0/96x96.png
   product_page: https://www.adobe.com/go/sampler-more-info
   whats_new_url: https://www.adobe.com/go/sampler-release-notes
   system_requirements_url: https://www.adobe.com/go/Substance-3D-system-requirements-Sampler

@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 08, 2026 02:33 AM EST",
+  "last_updated": "December 08, 2026 03:15 PM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -11,11 +11,11 @@
     },
     "AEFTBETA": {
       "display_name": "After Effects (Beta)",
-      "version": "27.1.0.69"
+      "version": "27.1.0.70"
     },
     "AICY": {
       "display_name": "InCopy",
-      "version": "22.0.0.104"
+      "version": "22.0.1.010"
     },
     "AME": {
       "display_name": "Media Encoder",
@@ -23,7 +23,7 @@
     },
     "AMEBETA": {
       "display_name": "Media Encoder (Beta)",
-      "version": "27.1.0.70"
+      "version": "27.1.0.71"
     },
     "APRO": {
       "display_name": "Acrobat",
@@ -31,7 +31,7 @@
     },
     "ARDR": {
       "display_name": "Acrobat Reader",
-      "version": "26.003.22182"
+      "version": "26.003.22210"
     },
     "ASCT": {
       "display_name": "Scout CC",
@@ -55,7 +55,7 @@
     },
     "DRWV": {
       "display_name": "Dreamweaver",
-      "version": "21.8.2.15995"
+      "version": "21.8.3.16011"
     },
     "ESHR": {
       "display_name": "Dimension",
@@ -79,7 +79,7 @@
     },
     "IDSN": {
       "display_name": "InDesign",
-      "version": "22.0.0.104"
+      "version": "22.0.1.010"
     },
     "IDSNBETA": {
       "display_name": "InDesign (Beta)",
@@ -87,7 +87,7 @@
     },
     "ILST": {
       "display_name": "Illustrator",
-      "version": "31.0.0.84"
+      "version": "31.0.1.8"
     },
     "ILSTPR": {
       "display_name": "Illustrator (Prerelease)",
@@ -143,15 +143,15 @@
     },
     "SBSTA": {
       "display_name": "Substance 3D Sampler",
-      "version": "6.0.4.10899"
+      "version": "6.1.0.11478"
     },
     "SBSTD": {
       "display_name": "Substance 3D Designer",
-      "version": "16.0.7.11787"
+      "version": "16.1.0.12119"
     },
     "SBSTP": {
       "display_name": "Substance 3D Painter",
-      "version": "12.2.0.5909"
+      "version": "12.2.1.6151"
     },
     "SPRKBE": {
       "display_name": "XD (Beta)",
