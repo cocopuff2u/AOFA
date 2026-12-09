@@ -1,17 +1,17 @@
-last_updated: December 09, 2026 12:32 AM EST
+last_updated: December 09, 2026 03:36 PM EST
 products:
 - display_name: Acrobat
   sap_code: APRO
   version: '26.1'
-  full_version: 26.003.22110
-  release_date: '2026-11-16'
+  full_version: 26.003.22210
+  release_date: '2026-12-08'
   license_mode: RESIDUAL
   min_macos_version: 10.15.0
-  download_size: 1.09 GB
+  download_size: 1.10 GB
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
-  download_url_universal: https://ardownload2.adobe.com/pub/adobe/acrobat/mac/AcrobatDC/2600322110/AcrobatDCUpd2600322110.dmg
+  download_url_universal: https://ardownload2.adobe.com/pub/adobe/acrobat/mac/AcrobatDC/2600322210/AcrobatDCUpd2600322210.dmg
   icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/APRO/26.1/96x96.png
   product_page: https://creative.adobe.com/products/acrobat
   whats_new_url: https://www.adobe.com/go/ffc-acr-latest-version
@@ -128,8 +128,8 @@ products:
   - video-audio
 - display_name: Audition (Beta)
   sap_code: AUDTBETA
-  version: '27.1'
-  full_version: 27.1.0.71
+  version: '27.2'
+  full_version: 27.2.0.2
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
@@ -138,7 +138,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/AUDTBETA/27.1/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/AUDTBETA/27.2/96x96.png
   product_page: https://www.adobe.com/products/audition.html
   whats_new_url: https://helpx.adobe.com/audition/using/whats-new.html
   system_requirements_url: https://helpx.adobe.com/audition/system-requirements.html
@@ -609,8 +609,8 @@ products:
   - video-audio
 - display_name: Premiere (Beta)
   sap_code: PPROBETA
-  version: '27.1'
-  full_version: 27.1.0.72
+  version: '27.2'
+  full_version: 27.2.0.1
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
@@ -619,7 +619,7 @@ products:
   download_url_arm64: N/A
   download_url_intel: N/A
   download_url_universal: N/A
-  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/PPROBETA/27.1/96x96.png
+  icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/PPROBETA/27.2/96x96.png
   product_page: https://www.adobe.com/products/premiere.html
   whats_new_url: https://helpx.adobe.com/premiere-pro/using/whats-new.html
   system_requirements_url: https://helpx.adobe.com/premiere-pro/system-requirements.html

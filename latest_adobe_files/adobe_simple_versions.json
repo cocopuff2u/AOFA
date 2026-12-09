@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 09, 2026 12:32 AM EST",
+  "last_updated": "December 09, 2026 03:36 PM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -27,7 +27,7 @@
     },
     "APRO": {
       "display_name": "Acrobat",
-      "version": "26.003.22110"
+      "version": "26.003.22210"
     },
     "ARDR": {
       "display_name": "Acrobat Reader",
@@ -43,7 +43,7 @@
     },
     "AUDTBETA": {
       "display_name": "Audition (Beta)",
-      "version": "27.1.0.71"
+      "version": "27.2.0.2"
     },
     "CHAR": {
       "display_name": "Character Animator",
@@ -139,7 +139,7 @@
     },
     "PPROBETA": {
       "display_name": "Premiere (Beta)",
-      "version": "27.1.0.72"
+      "version": "27.2.0.1"
     },
     "SBSTA": {
       "display_name": "Substance 3D Sampler",

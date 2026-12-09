@@ -1,20 +1,20 @@
 <?xml version="1.0" ?>
 <adobe_products>
-  <last_updated>December 09, 2026 12:32 AM EST</last_updated>
+  <last_updated>December 09, 2026 03:36 PM EST</last_updated>
   <products>
     <product>
       <display_name>Acrobat</display_name>
       <sap_code>APRO</sap_code>
       <version>26.1</version>
-      <full_version>26.003.22110</full_version>
-      <release_date>2026-11-16</release_date>
+      <full_version>26.003.22210</full_version>
+      <release_date>2026-12-08</release_date>
       <license_mode>RESIDUAL</license_mode>
       <min_macos_version>10.15.0</min_macos_version>
-      <download_size>1.09 GB</download_size>
+      <download_size>1.10 GB</download_size>
       <installer_version>N/A</installer_version>
       <download_url_arm64>N/A</download_url_arm64>
       <download_url_intel>N/A</download_url_intel>
-      <download_url_universal>https://ardownload2.adobe.com/pub/adobe/acrobat/mac/AcrobatDC/2600322110/AcrobatDCUpd2600322110.dmg</download_url_universal>
+      <download_url_universal>https://ardownload2.adobe.com/pub/adobe/acrobat/mac/AcrobatDC/2600322210/AcrobatDCUpd2600322210.dmg</download_url_universal>
       <icon_url>https://ffc-static-cdn.oobesaas.adobe.com/icons/APRO/26.1/96x96.png</icon_url>
       <product_page>https://creative.adobe.com/products/acrobat</product_page>
       <whats_new_url>https://www.adobe.com/go/ffc-acr-latest-version</whats_new_url>
@@ -151,8 +151,8 @@
     <product>
       <display_name>Audition (Beta)</display_name>
       <sap_code>AUDTBETA</sap_code>
-      <version>27.1</version>
-      <full_version>27.1.0.71</full_version>
+      <version>27.2</version>
+      <full_version>27.2.0.2</full_version>
       <release_date>N/A</release_date>
       <license_mode>PAID</license_mode>
       <min_macos_version>15.0.0</min_macos_version>
@@ -161,7 +161,7 @@
       <download_url_arm64>N/A</download_url_arm64>
       <download_url_intel>N/A</download_url_intel>
       <download_url_universal>N/A</download_url_universal>
-      <icon_url>https://ffc-static-cdn.oobesaas.adobe.com/icons/AUDTBETA/27.1/96x96.png</icon_url>
+      <icon_url>https://ffc-static-cdn.oobesaas.adobe.com/icons/AUDTBETA/27.2/96x96.png</icon_url>
       <product_page>https://www.adobe.com/products/audition.html</product_page>
       <whats_new_url>https://helpx.adobe.com/audition/using/whats-new.html</whats_new_url>
       <system_requirements_url>https://helpx.adobe.com/audition/system-requirements.html</system_requirements_url>
@@ -704,8 +704,8 @@
     <product>
       <display_name>Premiere (Beta)</display_name>
       <sap_code>PPROBETA</sap_code>
-      <version>27.1</version>
-      <full_version>27.1.0.72</full_version>
+      <version>27.2</version>
+      <full_version>27.2.0.1</full_version>
       <release_date>N/A</release_date>
       <license_mode>PAID</license_mode>
       <min_macos_version>15.0.0</min_macos_version>
@@ -714,7 +714,7 @@
       <download_url_arm64>N/A</download_url_arm64>
       <download_url_intel>N/A</download_url_intel>
       <download_url_universal>N/A</download_url_universal>
-      <icon_url>https://ffc-static-cdn.oobesaas.adobe.com/icons/PPROBETA/27.1/96x96.png</icon_url>
+      <icon_url>https://ffc-static-cdn.oobesaas.adobe.com/icons/PPROBETA/27.2/96x96.png</icon_url>
       <product_page>https://www.adobe.com/products/premiere.html</product_page>
       <whats_new_url>https://helpx.adobe.com/premiere-pro/using/whats-new.html</whats_new_url>
       <system_requirements_url>https://helpx.adobe.com/premiere-pro/system-requirements.html</system_requirements_url>

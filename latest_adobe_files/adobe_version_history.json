@@ -1,11 +1,27 @@
 {
-  "last_updated": "December 09, 2026 12:32 AM EST",
+  "last_updated": "December 09, 2026 03:36 PM EST",
   "versions": [
     {
       "display_name": "Premiere (Beta)",
       "sap_code": "PPROBETA",
       "version": "27.1",
       "full_version": "27.1.0.72",
+      "release_date": "2026-12-09",
+      "date_source": "first_seen"
+    },
+    {
+      "display_name": "Premiere (Beta)",
+      "sap_code": "PPROBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.1",
+      "release_date": "2026-12-09",
+      "date_source": "first_seen"
+    },
+    {
+      "display_name": "Audition (Beta)",
+      "sap_code": "AUDTBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.2",
       "release_date": "2026-12-09",
       "date_source": "first_seen"
     },
@@ -93,6 +109,14 @@
       "display_name": "Acrobat Reader",
       "sap_code": "ARDR",
       "version": "26.003",
+      "full_version": "26.003.22210",
+      "release_date": "2026-12-08",
+      "date_source": "api"
+    },
+    {
+      "display_name": "Acrobat",
+      "sap_code": "APRO",
+      "version": "26.1",
       "full_version": "26.003.22210",
       "release_date": "2026-12-08",
       "date_source": "api"
