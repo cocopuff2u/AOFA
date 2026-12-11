@@ -1,11 +1,27 @@
 {
-  "last_updated": "December 10, 2026 04:23 AM EST",
+  "last_updated": "December 10, 2026 10:16 PM EST",
   "versions": [
+    {
+      "display_name": "Premiere (Beta)",
+      "sap_code": "PPROBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.2",
+      "release_date": "2026-12-10",
+      "date_source": "first_seen"
+    },
     {
       "display_name": "Media Encoder (Beta)",
       "sap_code": "AMEBETA",
       "version": "27.2",
       "full_version": "27.2.0.2",
+      "release_date": "2026-12-10",
+      "date_source": "first_seen"
+    },
+    {
+      "display_name": "Audition (Beta)",
+      "sap_code": "AUDTBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.3",
       "release_date": "2026-12-10",
       "date_source": "first_seen"
     },
