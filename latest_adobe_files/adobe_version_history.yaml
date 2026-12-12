@@ -1,5 +1,11 @@
-last_updated: "December 11, 2026 03:42 PM EST"
+last_updated: "December 12, 2026 05:58 AM EST"
 versions:
+  - display_name: "Premiere (Beta)"
+    sap_code: "PPROBETA"
+    version: "27.2"
+    full_version: "27.2.0.4"
+    release_date: "2026-12-12"
+    date_source: "first_seen"
   - display_name: "Premiere (Beta)"
     sap_code: "PPROBETA"
     version: "27.2"
