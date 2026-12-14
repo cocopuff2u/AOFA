@@ -1,4 +1,4 @@
-last_updated: December 13, 2026 12:24 PM EST
+last_updated: December 14, 2026 02:41 AM EST
 products:
 - display_name: Acrobat
   sap_code: APRO
@@ -190,7 +190,7 @@ products:
   release_date: N/A
   license_mode: FREEMIUM
   min_macos_version: 14.0.0
-  download_size: 1.65 GB
+  download_size: 1.52 GB
   installer_version: N/A
   download_url_arm64: N/A
   download_url_intel: N/A
@@ -229,7 +229,7 @@ products:
   download_size: 262.7 MB
   installer_version: 6.11.0.478.6
   download_url_arm64: https://ccmdls.adobe.com/AdobeProducts/StandaloneBuilds/ACCC/ESD/6.11.0/478.6/macarm64/ACCCx6_11_0_478_6.dmg
-  download_url_intel: https://ccmdls.adobe.com/AdobeProducts/StandaloneBuilds/ACCC/ESD/6.11.0/478.6/osx10/ACCCx6_11_0_478_6.dmg
+  download_url_intel: https://ccmdls.adobe.com/AdobeProducts/StandaloneBuilds/ACCC/ESD/6.11.1/1.9/osx10/ACCCx6_11_1_1_9.dmg
   download_url_universal: N/A
   icon_url: https://ffc-static-cdn.oobesaas.adobe.com/icons/KCCC/6.11.0/96x96.png
   product_page: N/A

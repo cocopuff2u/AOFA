@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <adobe_products>
-  <last_updated>December 13, 2026 12:24 PM EST</last_updated>
+  <last_updated>December 14, 2026 02:41 AM EST</last_updated>
   <products>
     <product>
       <display_name>Acrobat</display_name>
@@ -222,7 +222,7 @@
       <release_date>N/A</release_date>
       <license_mode>FREEMIUM</license_mode>
       <min_macos_version>14.0.0</min_macos_version>
-      <download_size>1.65 GB</download_size>
+      <download_size>1.52 GB</download_size>
       <installer_version>N/A</installer_version>
       <download_url_arm64>N/A</download_url_arm64>
       <download_url_intel>N/A</download_url_intel>
@@ -267,7 +267,7 @@
       <download_size>262.7 MB</download_size>
       <installer_version>6.11.0.478.6</installer_version>
       <download_url_arm64>https://ccmdls.adobe.com/AdobeProducts/StandaloneBuilds/ACCC/ESD/6.11.0/478.6/macarm64/ACCCx6_11_0_478_6.dmg</download_url_arm64>
-      <download_url_intel>https://ccmdls.adobe.com/AdobeProducts/StandaloneBuilds/ACCC/ESD/6.11.0/478.6/osx10/ACCCx6_11_0_478_6.dmg</download_url_intel>
+      <download_url_intel>https://ccmdls.adobe.com/AdobeProducts/StandaloneBuilds/ACCC/ESD/6.11.1/1.9/osx10/ACCCx6_11_1_1_9.dmg</download_url_intel>
       <download_url_universal>N/A</download_url_universal>
       <icon_url>https://ffc-static-cdn.oobesaas.adobe.com/icons/KCCC/6.11.0/96x96.png</icon_url>
       <product_page>N/A</product_page>
