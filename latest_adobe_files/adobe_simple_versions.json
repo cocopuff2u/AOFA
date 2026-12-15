@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 14, 2026 02:41 AM EST",
+  "last_updated": "December 14, 2026 11:56 PM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -11,7 +11,7 @@
     },
     "AEFTBETA": {
       "display_name": "After Effects (Beta)",
-      "version": "27.1.0.71"
+      "version": "27.2.0.5"
     },
     "AICY": {
       "display_name": "InCopy",
@@ -23,7 +23,7 @@
     },
     "AMEBETA": {
       "display_name": "Media Encoder (Beta)",
-      "version": "27.2.0.2"
+      "version": "27.2.0.6"
     },
     "APRO": {
       "display_name": "Acrobat",
@@ -43,7 +43,7 @@
     },
     "AUDTBETA": {
       "display_name": "Audition (Beta)",
-      "version": "27.2.0.5"
+      "version": "27.2.0.7"
     },
     "CHAR": {
       "display_name": "Character Animator",
@@ -103,7 +103,7 @@
     },
     "KCCC": {
       "display_name": "Creative Cloud",
-      "version": "6.11.0.479"
+      "version": "6.11.1"
     },
     "KEMN": {
       "display_name": "Extension Manager CC",
@@ -139,7 +139,7 @@
     },
     "PPROBETA": {
       "display_name": "Premiere (Beta)",
-      "version": "27.2.0.5"
+      "version": "27.2.0.6"
     },
     "SBSTA": {
       "display_name": "Substance 3D Sampler",
