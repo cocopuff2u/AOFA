@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <adobe_products>
-  <last_updated>December 16, 2026 07:17 AM EST</last_updated>
+  <last_updated>December 16, 2026 04:38 PM EST</last_updated>
   <products>
     <product>
       <display_name>Acrobat</display_name>
@@ -152,7 +152,7 @@
       <display_name>Audition (Beta)</display_name>
       <sap_code>AUDTBETA</sap_code>
       <version>27.2</version>
-      <full_version>27.2.0.8</full_version>
+      <full_version>27.2.0.9</full_version>
       <release_date>N/A</release_date>
       <license_mode>PAID</license_mode>
       <min_macos_version>15.0.0</min_macos_version>
@@ -511,7 +511,7 @@
       <display_name>InDesign (Beta)</display_name>
       <sap_code>IDSNBETA</sap_code>
       <version>22.1</version>
-      <full_version>22.1.0.019</full_version>
+      <full_version>22.1.0.051</full_version>
       <release_date>N/A</release_date>
       <license_mode>PAID</license_mode>
       <min_macos_version>14.0.0</min_macos_version>
