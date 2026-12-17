@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 17, 2026 04:37 AM EST",
+  "last_updated": "December 17, 2026 04:06 PM EST",
   "versions": [
     {
       "display_name": "Premiere (Beta)",
@@ -10,10 +10,26 @@
       "date_source": "first_seen"
     },
     {
+      "display_name": "Photoshop",
+      "sap_code": "PHSP",
+      "version": "28.1",
+      "full_version": "28.1.0.12",
+      "release_date": "2026-12-17",
+      "date_source": "first_seen"
+    },
+    {
       "display_name": "Media Encoder (Beta)",
       "sap_code": "AMEBETA",
       "version": "27.2",
       "full_version": "27.2.0.9",
+      "release_date": "2026-12-17",
+      "date_source": "first_seen"
+    },
+    {
+      "display_name": "Audition (Beta)",
+      "sap_code": "AUDTBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.10",
       "release_date": "2026-12-17",
       "date_source": "first_seen"
     },
@@ -168,6 +184,14 @@
       "full_version": "27.2.0.3",
       "release_date": "2026-12-11",
       "date_source": "first_seen"
+    },
+    {
+      "display_name": "Lightroom Classic",
+      "sap_code": "LTRM",
+      "version": "16.1",
+      "full_version": "16.1.0.202612111216",
+      "release_date": "2026-12-11",
+      "date_source": "api"
     },
     {
       "display_name": "Audition (Beta)",
@@ -456,6 +480,14 @@
       "full_version": "27.1.0.67",
       "release_date": "2026-12-04",
       "date_source": "first_seen"
+    },
+    {
+      "display_name": "Lightroom",
+      "sap_code": "LRCC",
+      "version": "10.1",
+      "full_version": "10.1.202612041746",
+      "release_date": "2026-12-04",
+      "date_source": "api"
     },
     {
       "display_name": "Audition (Beta)",
