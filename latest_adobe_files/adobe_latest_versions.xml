@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <adobe_products>
-  <last_updated>December 16, 2026 09:14 PM EST</last_updated>
+  <last_updated>December 17, 2026 04:36 AM EST</last_updated>
   <products>
     <product>
       <display_name>Acrobat</display_name>
@@ -595,7 +595,7 @@
       <display_name>Media Encoder (Beta)</display_name>
       <sap_code>AMEBETA</sap_code>
       <version>27.2</version>
-      <full_version>27.2.0.7</full_version>
+      <full_version>27.2.0.9</full_version>
       <release_date>N/A</release_date>
       <license_mode>PAID</license_mode>
       <min_macos_version>15.0.0</min_macos_version>
@@ -705,7 +705,7 @@
       <display_name>Premiere (Beta)</display_name>
       <sap_code>PPROBETA</sap_code>
       <version>27.2</version>
-      <full_version>27.2.0.8</full_version>
+      <full_version>27.2.0.9</full_version>
       <release_date>N/A</release_date>
       <license_mode>PAID</license_mode>
       <min_macos_version>15.0.0</min_macos_version>
