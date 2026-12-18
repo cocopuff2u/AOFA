@@ -1,6 +1,22 @@
 {
-  "last_updated": "December 17, 2026 04:06 PM EST",
+  "last_updated": "December 18, 2026 09:56 AM EST",
   "versions": [
+    {
+      "display_name": "Substance 3D Designer",
+      "sap_code": "SBSTD",
+      "version": "16.1.2",
+      "full_version": "16.1.2.12187",
+      "release_date": "2026-12-18",
+      "date_source": "first_seen"
+    },
+    {
+      "display_name": "Media Encoder (Beta)",
+      "sap_code": "AMEBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.10",
+      "release_date": "2026-12-18",
+      "date_source": "first_seen"
+    },
     {
       "display_name": "Premiere (Beta)",
       "sap_code": "PPROBETA",

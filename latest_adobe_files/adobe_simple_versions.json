@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 18, 2026 03:00 AM EST",
+  "last_updated": "December 18, 2026 09:56 AM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -23,7 +23,7 @@
     },
     "AMEBETA": {
       "display_name": "Media Encoder (Beta)",
-      "version": "27.2.0.9"
+      "version": "27.2.0.10"
     },
     "APRO": {
       "display_name": "Acrobat",
@@ -147,7 +147,7 @@
     },
     "SBSTD": {
       "display_name": "Substance 3D Designer",
-      "version": "16.1.1.12153"
+      "version": "16.1.2.12187"
     },
     "SBSTP": {
       "display_name": "Substance 3D Painter",
