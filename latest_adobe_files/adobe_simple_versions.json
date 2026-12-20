@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 19, 2026 08:48 PM EST",
+  "last_updated": "December 20, 2026 02:55 AM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -23,7 +23,7 @@
     },
     "AMEBETA": {
       "display_name": "Media Encoder (Beta)",
-      "version": "27.2.0.11"
+      "version": "27.2.0.12"
     },
     "APRO": {
       "display_name": "Acrobat",
