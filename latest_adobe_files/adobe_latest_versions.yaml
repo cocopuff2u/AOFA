@@ -1,4 +1,4 @@
-last_updated: December 21, 2026 10:49 PM EST
+last_updated: December 22, 2026 06:21 AM EST
 products:
 - display_name: Acrobat
   sap_code: APRO
@@ -514,7 +514,7 @@ products:
 - display_name: Media Encoder (Beta)
   sap_code: AMEBETA
   version: '27.2'
-  full_version: 27.2.0.13
+  full_version: 27.2.0.14
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
@@ -610,7 +610,7 @@ products:
 - display_name: Premiere (Beta)
   sap_code: PPROBETA
   version: '27.2'
-  full_version: 27.2.0.13
+  full_version: 27.2.0.14
   release_date: N/A
   license_mode: PAID
   min_macos_version: 15.0.0
