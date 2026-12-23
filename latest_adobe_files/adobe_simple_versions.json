@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 23, 2026 02:04 AM EST",
+  "last_updated": "December 23, 2026 10:41 AM EST",
   "products": {
     "AAM": {
       "display_name": "Adobe Application Manager",
@@ -139,7 +139,7 @@
     },
     "PPROBETA": {
       "display_name": "Premiere (Beta)",
-      "version": "27.2.0.14"
+      "version": "27.2.0.15"
     },
     "SBSTA": {
       "display_name": "Substance 3D Sampler",
