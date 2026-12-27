@@ -1,6 +1,14 @@
 {
-  "last_updated": "December 26, 2026 11:14 AM EST",
+  "last_updated": "December 27, 2026 09:27 AM EST",
   "versions": [
+    {
+      "display_name": "Premiere (Beta)",
+      "sap_code": "PPROBETA",
+      "version": "27.2",
+      "full_version": "27.2.0.19",
+      "release_date": "2026-12-27",
+      "date_source": "first_seen"
+    },
     {
       "display_name": "Premiere (Beta)",
       "sap_code": "PPROBETA",

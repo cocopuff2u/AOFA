@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 27, 2026 02:01 AM EST",
+  "last_updated": "December 27, 2026 09:27 AM EST",
   "products": [
     {
       "display_name": "Acrobat",
@@ -704,7 +704,7 @@
       "display_name": "Premiere (Beta)",
       "sap_code": "PPROBETA",
       "version": "27.2",
-      "full_version": "27.2.0.18",
+      "full_version": "27.2.0.19",
       "release_date": "N/A",
       "license_mode": "PAID",
       "min_macos_version": "15.0.0",
